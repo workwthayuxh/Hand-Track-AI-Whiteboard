@@ -18,7 +18,6 @@ All you need is a modern browser and a webcam.
 How to Run
 	1.	Clone the repository:
 
-git clone https://github.com/kristel/handtrack-paint.git
 cd handtrack-paint
 
 
